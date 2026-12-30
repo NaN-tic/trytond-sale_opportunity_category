@@ -49,3 +49,11 @@ msgstr "Categoría"
 msgctxt "view:sale.opportunity.category:"
 msgid "Category"
 msgstr "Categoría"
+
+msgctxt "field:sale.opportunity.category,code:"
+msgid "Code"
+msgstr "Código"
+
+msgctxt "model:sale.opportunity.category,string:"
+msgid "Sale Opportunity Category"
+msgstr "Categoría"
